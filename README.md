@@ -1,5 +1,7 @@
 # AI Studio Crew : Let's hire your crew
 
+> **Disclaimer:** This project is intended for demonstration purposes only. It is not intended for use in a production environment.
+
 > **You direct. We're the crew.**
 
 You now have a film crew that lives inside Antigravity. You don't operate any

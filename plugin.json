@@ -1,0 +1,13 @@
+{
+  "name": "ai-studio-crew",
+  "displayName": "AI Studio Crew",
+  "version": "0.1.0",
+  "description": "Your AI film crew, living in Antigravity. Brief the 1st AD; they call the right crew (Casting, DOP, Camera, Voice, Editor, Sound, Composer, Mixer, Colorist, Post) and the right tools, run dailies, and bring you the cut. Built for micro-drama and short-form episodic production.",
+  "author": { "name": "Girish Nair" },
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Run a tech check and verify our Vertex AI project configuration",
+    "Start a new production and cast the lead from my reference images",
+    "Break down this script into scenes and bring me dailies for Scene 1"
+  ]
+}
